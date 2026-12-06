@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-page: #fafafc;
+  --surface: #ffffff;
+  --ink: #1a1a2e;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: #f0f0f6;
+  color: var(--ink);
+  overscroll-behavior-y: contain;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.spring-tap {
+  transition: transform 180ms cubic-bezier(0.34, 1.56, 0.64, 1), background-color 180ms ease;
+}
+.spring-tap:active {
+  transform: scale(0.96);
+}
